@@ -44,7 +44,7 @@ export const DATA = {
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://dub.sh/dillion-github",
+        url: "https://github.com/dev-tomas",
         icon: Icons.github,
         navbar: true,
       },
@@ -281,5 +281,22 @@ export const DATA = {
         "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
     },
   ],
-  hackathons: [],
+  hackathons: [
+    {
+      title: "Ensiapukurssi EA1",
+      dates: "Toukokuu 2023",
+      location: "Helsinki",
+      description: "Hätäensiapu ja pelastustoimet. Valmius toimia yllättävissä hätätilanteissa.",
+      image: "",
+      links: [],
+    },
+    {
+      title: "Hygieniapassi",
+      dates: "2020",
+      location: "Suomi",
+      description: "Suoritettu osana nuoriso-ohjaajan työtä.",
+      image: "",
+      links: [],
+    }
+    ],
 } as const;
