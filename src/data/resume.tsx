@@ -283,10 +283,10 @@ export const DATA = {
   ],
   hackathons: [
     {
-      title: "Ensiapukurssi EA1",
+      title: "esimerkki 1",
       dates: "Toukokuu 2023",
       location: "Helsinki",
-      description: "Hätäensiapu ja pelastustoimet. Valmius toimia yllättävissä hätätilanteissa.",
+      description: "esimerkki",
       image: "",
       links: [],
     },
