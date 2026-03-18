@@ -21,7 +21,7 @@ export const DATA = {
   description:
     "Monipuolinen digiosaaja, tietojenkäsittelyn tradenomi ja nuorisotyön ammattilainen. Hallitsen niin ohjelmistot kuin fyysiset laitteetkin, ja taklaan vaikeimmatkin IT-haasteet periksiantamattomalla asenteella",
   summary:
-    "Vuoden 2017 valmistumiseni jälkeen työskentelin monipuolisesti nuoriso- ja vapaa-ajan ohjauksen parissa. Vuonna 2022 päätin seurata toista suurta mielenkiinnon kohdettani eli teknologiaa, joten aloitin [tietojenkäsittelyn tradenomiopinnot](/#education). Nautin erilaisten IT-projektien parissa työskentelystä – yksi tuoreimmista töistäni on [verkkovalmennussivusto, jonka löydät projektit-osiosta](/#projects). Minua kiehtoo se, miten teknisellä osaamisella ja Helpdesk-tuella voidaan helpottaa ihmisten arkea.",
+    "Työurani alkoi nuorisotyön parissa, jossa työskentelin erilaisissa tehtävissä. Vuonna 2022 päätin kuitenkin seurata toista suurta mielenkiinnon kohdettani eli teknologiaa, joten aloitin [tietojenkäsittelyn tradenomiopinnot](/#education). Nautin erilaisten IT-projektien parissa työskentelystä – yksi tuoreimmista töistäni on [verkkovalmennussivusto, jonka löydät projektit-osiosta](/#projects). Minua kiehtoo se, miten teknisellä osaamisella ja Helpdesk-tuella voidaan helpottaa ihmisten arkea.",
   avatarUrl: "/me.png",
   skills: [
     { name: "IT-tuki & Helpdesk", icon: LifeBuoy },
@@ -63,10 +63,10 @@ export const DATA = {
 
         navbar: true,
       },
-      Youtube: {
-        name: "Youtube",
-        url: "https://dub.sh/dillion-youtube",
-        icon: Icons.youtube,
+      Instagram: {
+        name: "Instagram",
+        url: "https://instagram.com/liftingtomas", // <-- Laita oikea linkki!
+        icon: Icons.instagram,
         navbar: true,
       },
       email: {
@@ -150,7 +150,7 @@ export const DATA = {
   education: [
     {
       school: "Laurea ammattikorkeakoulu",
-      href: "https://buildspace.so",
+      href: "https://www.laurea.fi/koulutus/liiketalous-ja-tietojenkasittely/tietojenkasittely-amk/",
       degree: "Liiketalouden ammattikorkeakoulututkinto, tietojenkäsittely",
       logoUrl: "laurea.png",
       start: "2022",
@@ -158,7 +158,7 @@ export const DATA = {
     },
     {
       school: "Keuda",
-      href: "https://uwaterloo.ca",
+      href: "https://www.keuda.fi/koulutus/kasvatus-ja-ohjausalan-perustutkinto-yhteishaku/",
       degree: "Nuoriso- ja vapaa-ajan ohjauksen perustutkinto",
       logoUrl: "keuda.png",
       start: "2014",
@@ -168,36 +168,15 @@ export const DATA = {
   projects: [
   
     {
-      title: "Verkkosivuprojekti",
-      href: "https://magicui.design",
-      dates: "June 2023 - Present",
+      title: "fannisavela.fi verkkosivusto",
+      href: "https:fannisavela.fi", // tai mikä osoite onkaan
+      dates: "2025",
       active: true,
-      description:
-        "Designed, developed and sold animated UI components for developers.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://fannisavela.fi",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/magicuidesign/magicui",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
+      description: "Ammattimainen verkkosivusto ja digitaalinen portfolio voimanostovalmentajalle...",
+      technologies: ["vanilla", "HTML", "CSS", "javascript"],
+      links: [],
       image: "",
-      video: "https://cdn.magicui.design/bento-grid.mp4",
+      video: "/savela-video.mp4"
     },
     
     {
@@ -252,12 +231,12 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Automatic Chat",
+      title: "Tulossa pian",
       href: "https://automatic.chat",
       dates: "April 2023 - March 2024",
       active: true,
       description:
-        "Developed an AI Customer Support Chatbot which automatically responds to customer support tickets using the latest GPT models.",
+        "Tulossa",
       technologies: [
         "Next.js",
         "Typescript",
